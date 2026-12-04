@@ -1,0 +1,6 @@
+ten = input("Ten: " )
+tuoi = int(input("Tuổi: "))
+chieu_cao = float(input("Chiều cao (m): "))
+print(ten,tuoi,chieu_cao)
+print("Tuoi nam sau: ", tuoi + 1)
+print(type(tuoi),type(chieu_cao))

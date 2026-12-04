@@ -1,0 +1,5 @@
+tuoi_a = int(input("Nhap tuoi a: "))
+tuoi_b = int(input("Nhap tuoi b: "))
+print("a lon hon b:", tuoi_a > tuoi_b)
+print("a be hon b:", tuoi_a < tuoi_b)
+print("a bang b:", tuoi_b == tuoi_a)
